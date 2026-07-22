@@ -15,7 +15,7 @@ gem "devise-i18n"
 gem "rails-i18n", "~> 8.0"
 
 # Background jobs com PostgreSQL (sem Redis)
-gem "good_job", "~> 4.0"
+gem "good_job", "~> 4.19"
 
 # CSS
 gem "tailwindcss-rails"
